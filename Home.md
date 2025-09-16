@@ -1,6 +1,6 @@
 # Test
 
-$e^x-1$
+$e^x-1 + \frac{2}{5}$
 
 
 Welcome to the forkme wiki!
